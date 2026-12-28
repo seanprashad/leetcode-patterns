@@ -51,7 +51,7 @@ export default function AboutPanel() {
         <div className="h-[calc(100%-49px)] overflow-y-auto px-5 py-5">
           <div className="space-y-5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
             <p>
-              In <span className="font-semibold text-zinc-900 dark:text-zinc-100">2019</span>, as a broke college
+              In <span className="font-semibold text-zinc-900 dark:text-zinc-100">2018</span>, as a broke college
               student who couldn&apos;t afford premium interview resources, I spent countless hours searching
               for free materials and teaching myself React to build <span className="font-semibold text-zinc-900 dark:text-zinc-100">Leetcode Patterns</span>.
             </p>
